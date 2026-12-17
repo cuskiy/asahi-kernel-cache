@@ -46,5 +46,8 @@ jobs:
       - name: Build linux-asahi kernel
         run: nix build .#linux-asahi
 
+      - name: Build uboot
+        run: nix build .#uboot-asahi
+
 
 
