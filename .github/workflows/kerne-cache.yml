@@ -43,11 +43,7 @@ jobs:
           name: cuskiy
           authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
 
-      - name: Build linux-asahi kernel
-        run: nix build .#linux-asahi
-
-      - name: Build uboot
-        run: nix build .#uboot-asahi
-
+      - name: Build linux-asahi
+        run: nix build .#linux-asahi .#uboot-asahi
 
 
