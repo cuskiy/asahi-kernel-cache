@@ -24,6 +24,8 @@
     {
       packages.${system} = {
         linux-asahi = pkgs.linux-asahi.kernel;
+        linux-asahi-modules = pkgs.linux-asahi.kernel.modules;
+        linux-asahi-dev = pkgs.linux-asahi.kernel.dev;
         uboot-asahi = pkgs.uboot-asahi;
       };
     };

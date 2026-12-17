@@ -44,7 +44,7 @@ jobs:
           authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
 
       - name: Build linux-asahi kernel
-        run: nix build .#linux-asahi
+        run: nix build .#linux-asahi .#linux-asahi-modules .#linux-asahi-dev
 
       - name: Build uboot
         run: nix build .#uboot-asahi
