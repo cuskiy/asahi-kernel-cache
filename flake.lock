@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798221530,
-        "narHash": "sha256-3F4XxyfwtBX5C6ZOpkOx0mJPeWGlezrLqaQdBNxfeGI=",
+        "lastModified": 1798761689,
+        "narHash": "sha256-8eDmQyACiHBukyFAvLxDv2Tft/3tlbg97uqkv1PH2D0=",
         "owner": "nix-community",
         "repo": "nixos-apple-silicon",
-        "rev": "e5d94979fb391482fa77bfc644cd4ead7cf256e8",
+        "rev": "c74322744e8e291a9c1c38f5046e2aed440e408a",
         "type": "github"
       },
       "original": {
